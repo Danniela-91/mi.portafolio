@@ -52,6 +52,13 @@ Este proyecto está abajo la licencia MIT.
 
 ---
 
-Hecho con ♥ by Daniela Tenório
+## 👤 Autor
+
+✨ Desarrollado con 💜 por Daniela Tenório
+
+- 📫 Contacto: `danniela.tenorio91@gmail.com`
+- 🔗 Conéctate conmigo en: [LinkedIn](https://linkedin.com)
+
+
 
 
