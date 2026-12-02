@@ -50,7 +50,7 @@ Algunas mejoras que se pueden aplicar:
 
 Este proyecto está abajo la licencia MIT.
 
-## 👤 Autor
+## 👩🏻‍💻 Autor
 
 ✨ Desarrollado con 💜 por Daniela Tenório
 
